@@ -18,10 +18,11 @@ module "eks" {
 
   eks_managed_node_groups = {
     default = {
-      instance_types = ["t3.medium"]
+      instance_types = ["t3a.medium"]
       desired_size   = 1
       min_size       = 1
-      max_size       = 3
+      max_size       = 3 
+      capacity_type  = "SPOT"
     }
   }
 

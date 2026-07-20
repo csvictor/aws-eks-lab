@@ -48,7 +48,7 @@ module "eks_admins_iam_group" {
   create_group = true
 
   group_users = [
-    "HectorCuadros",
+    "tuxeks",
   ]
 
   custom_group_policy_arns = [

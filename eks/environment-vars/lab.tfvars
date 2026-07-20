@@ -1,10 +1,10 @@
 region       = "us-east-1"
-cluster_name = "eks-labs"
+cluster_name = "eks-tux"
 eks_version = "1.33"
-environment  = "lab"
+environment  = "dev"
 create_vpc = false
-vpc_id         = "vpc-XXXXXXXXXXXXx"
-subnets_lists = ["subnet-XXXXXXXXXXXXXXxx", "subnet-XXXXXXXXXXXX"]
+vpc_id         = "vpc-02023136b299dc6b9"
+subnets_lists = ["subnet-078f01a898806ddde", "subnet-07698062b00a73bc1"]
 #Variables si crearemos la vpc
 vpc_name     = "vpc-lab"
 vpc_cidr    = "10.0.0.0/16"
